@@ -18,8 +18,8 @@ class InternetCubit extends Cubit<InternetConnectionStatus> {
     _updateConnectionStatus(await _connectivity.checkConnectivity());
   }
 
-  void _updateConnectionStatus(ConnectivityResult result) {
-    if (result == ConnectivityResult.none) {
+  void _updateConnectionStatus(List<ConnectivityResult> results) {
+    if (results.contains(ConnectivityResult.none)) {
       emit(InternetConnectionStatus.disconnected);
     } else {
       emit(InternetConnectionStatus.connected);
