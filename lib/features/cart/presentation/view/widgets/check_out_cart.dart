@@ -52,7 +52,7 @@ final Function() onPressed;
           ),
           CustomElevatedButton(
             style: const ButtonStyle(
-              backgroundColor: MaterialStatePropertyAll(appColor),
+              backgroundColor: WidgetStatePropertyAll(appColor),
             ),
             textButton: 'Order Now',
             onPressed:onPressed,

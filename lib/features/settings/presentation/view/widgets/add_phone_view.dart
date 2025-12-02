@@ -53,7 +53,7 @@ class AddPhoneView extends StatelessWidget {
               SizedBox(height:hightMedia * 0.05 ,),
               CustomElevatedButton(textButton: 'Update Phone',
                style: const ButtonStyle(
-                backgroundColor: MaterialStatePropertyAll(appColor)
+                backgroundColor: WidgetStatePropertyAll(appColor)
                ),
                onPressed: (){
                   if (phoneNumber.isEmpty) {

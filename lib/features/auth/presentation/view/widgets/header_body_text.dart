@@ -6,8 +6,8 @@ class HeaderBodyText extends StatelessWidget {
   const HeaderBodyText({
     required this.textHeader,
     required this.textBody,
-    Key? key,
-  }) : super(key: key);
+    super.key,
+  });
 
   final String textHeader;
   final String textBody;

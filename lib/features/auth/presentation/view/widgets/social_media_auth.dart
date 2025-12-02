@@ -13,7 +13,7 @@ final String textButton;
     return ElevatedButton(
       onPressed: onPressed,
       style: ButtonStyle(
-      fixedSize: MaterialStatePropertyAll(Size(widthButton, heightButton),),
+      fixedSize: WidgetStatePropertyAll(Size(widthButton, heightButton),),
     ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,

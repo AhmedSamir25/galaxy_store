@@ -29,11 +29,11 @@ class AuthRepository {
 
 //Sign with google
   Future<void> signInWithGoogle() async {
-    final GoogleSignInAccount? googleUser = await GoogleSignIn().signIn();
+    final GoogleSignInAccount? googleUser = await GoogleSignIn.instance.authenticate();
     final GoogleSignInAuthentication? googleAuth =
-        await googleUser?.authentication;
+        googleUser?.authentication;
     final credential = GoogleAuthProvider.credential(
-      accessToken: googleAuth?.accessToken,
+      accessToken: googleAuth?.idToken,
       idToken: googleAuth?.idToken,
     );
     await SetUserId().setUserId(userId:googleUser!.id);

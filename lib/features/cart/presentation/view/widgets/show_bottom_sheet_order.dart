@@ -27,7 +27,7 @@ class ShowBottomSheetOrder {
           Center(
             child: CustomElevatedButton(textButton: 'order now',
              style: const ButtonStyle(
-              backgroundColor: MaterialStatePropertyAll(appColor)
+              backgroundColor: WidgetStatePropertyAll(appColor)
              ),
               onPressed:onPressed),
           )

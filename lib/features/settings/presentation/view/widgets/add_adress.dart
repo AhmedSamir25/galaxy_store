@@ -53,7 +53,7 @@ class AddAdress extends StatelessWidget {
               SizedBox(height:hightMedia * 0.05 ,),
               CustomElevatedButton(textButton: 'Update adress',
                style: const ButtonStyle(
-                backgroundColor: MaterialStatePropertyAll(appColor)
+                backgroundColor: WidgetStatePropertyAll(appColor)
                ),
                onPressed: (){
                   if (userAdress.isEmpty) {

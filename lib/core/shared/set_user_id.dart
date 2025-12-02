@@ -7,7 +7,7 @@ static late SharedPreferences prefs;
     prefs = await SharedPreferences.getInstance();
   }
 
-  setUserId( {required String userId})async{
+  Future<void> setUserId( {required String userId})async{
    //prefs = await SharedPreferences.getInstance();
    await prefs.setString('userID', userId);
  }  

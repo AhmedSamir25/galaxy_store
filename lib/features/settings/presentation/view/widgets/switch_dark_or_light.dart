@@ -15,7 +15,7 @@ class _SwitchDarkOrLightState extends State<SwitchDarkOrLight> {
   Widget build(BuildContext context) {
     return   Switch(
       value: light,
-      activeColor: Colors.red,
+      activeThumbColor: Colors.red,
       onChanged: (bool value) {
         setState(() {
           light = value;

@@ -13,8 +13,8 @@ final Function() onPressed;
     return ElevatedButton(onPressed: onPressed,
 
     style: ButtonStyle(
-      fixedSize: MaterialStatePropertyAll(Size(widthButton, heightButton),),
-      backgroundColor: const MaterialStatePropertyAll(appColor)
+      fixedSize: WidgetStatePropertyAll(Size(widthButton, heightButton),),
+      backgroundColor: const WidgetStatePropertyAll(appColor)
     ),
      child: Text(textButton,style: TextStyles.textStyle20.copyWith(
       color: textButtonAndMassage,

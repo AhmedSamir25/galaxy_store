@@ -11,7 +11,7 @@ class SignOutButton extends StatelessWidget {
     final signOutCubit = BlocProvider.of<AuthCubit>(context);
     return  CustomElevatedButton(
       style: const ButtonStyle(
-        backgroundColor: MaterialStatePropertyAll(errorColor),
+        backgroundColor: WidgetStatePropertyAll(errorColor),
       ),
       textButton: 'Sign Out',
       onPressed: (){

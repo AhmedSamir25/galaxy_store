@@ -6,7 +6,7 @@ ThemeData darkTheme = ThemeData(
   //colorScheme: ColorScheme.fromSeed(seedColor: appColor),
   textButtonTheme: const TextButtonThemeData(
     style: ButtonStyle(
-      textStyle: MaterialStatePropertyAll(TextStyle(color: Colors.amber))
+      textStyle: WidgetStatePropertyAll(TextStyle(color: Colors.amber))
     )
   )
 );

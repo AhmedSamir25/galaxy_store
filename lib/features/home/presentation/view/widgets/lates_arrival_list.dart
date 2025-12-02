@@ -11,7 +11,7 @@ import 'package:fashionstown/features/home/presentation/manager/cubit/product_cu
 import 'package:go_router/go_router.dart';
 
 class LatesArrivalList extends StatefulWidget {
-  const LatesArrivalList({Key? key}) : super(key: key);
+  const LatesArrivalList({super.key});
 
   @override
   State<LatesArrivalList> createState() => _LatesArrivalListState();
